@@ -18,3 +18,7 @@ htmlcov/
 # Graphify is disabled for this project.
 **/graphify-out/
 /.graphify-venv/
+
+# Personal material, not part of the project.
+/guida-progetto-esa.pdf
+/presentazione-progetto-tirocinio-esa.md

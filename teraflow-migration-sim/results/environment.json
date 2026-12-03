@@ -80,7 +80,7 @@
         },
         {
           "Name": "dhi",
-          "Path": "C:\\Users\\matil\\.docker\\cli-plugins\\docker-dhi.exe",
+          "Path": "%USERPROFILE%\\.docker\\cli-plugins\\docker-dhi.exe",
           "SchemaVersion": "0.1.0",
           "ShadowedPaths": [
             "C:\\Program Files\\Docker\\cli-plugins\\docker-dhi.exe"
